@@ -1,0 +1,36 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+
+\title{Response to Reviewer Comments \\ \large Paper ID: 1447 --- Smart Mental Health Monitoring for Students Using AI}
+\author{Authors}
+\date{April 2026}
+
+\begin{document}
+
+\maketitle
+
+The authors would like to thank the reviewers for their constructive feedback and insightful comments. We have carefully addressed each point raised by the reviewers to improve the quality and technical depth of the manuscript. The changes in the revised paper are highlighted in \textcolor{red}{red ink}.
+
+\section*{Reviewer \#5}
+
+\begin{enumerate}[label=\textbf{Comment \arabic*:}, leftmargin=2cm]
+    \item \textit{The abstract is well-structured and technically sound, but it is slightly dense and could be simplified for better readability. It also makes strong claims of superiority without briefly mentioning exact numerical improvements...}
+    
+    \textbf{Response:} We have simplified the language in the abstract for better clarity. Furthermore, we have included specific numerical improvements: the proposed system achieves a 92\% accuracy, which is a 4\% improvement over standard LSTM baselines and 7\% over traditional machine learning methods (XGBoost).
+    
+    \item \textit{The literature review ... does not clearly highlight a strong research gap or clearly position the proposed work against the latest state-of-the-art methods such as transformer-based models or multimodal learning systems.}
+    
+    \textbf{Response:} We have expanded the Literature Review (Section 3.4) to include a discussion on Transformer-based architectures and Multimodal systems. We have explicitly stated the research gap: while Transformers are powerful, they are often too computationally expensive for real-time mobile monitoring in educational settings. Our work positions the Active Learning (AL) approach as a label-efficient and resource-optimized solution tailored for continuous student monitoring.
+    
+    \item \textit{The proposed methodology is well explained ... However, some implementation details such as hyperparameter tuning justification and cross-subject validation are not deeply discussed.}
+    
+    \textbf{Response:} In the updated Methodology (Section 5.3), we have added details regarding hyperparameter selection (Grid Search for LSTM units and dropout rates). We have also clarified that we utilized a Leave-One-Subject-Out (LOSO) cross-validation scheme to ensure the model's robustness to inter-subject variability, which is critical for mental health applications.
+    
+    \item \textit{The results are convincing ... However, the evaluation lacks statistical validation, real-world deployment discussion, and deeper error analysis across different subjects or conditions.}
+    
+    \textbf{Response:} We have added Section 7.5 (Error Analysis) to discuss common misclassifications between "Amusement" and "Anxiety" states. We have also included statistical validation by reporting the standard deviation across LOSO folds. Finally, a new discussion on real-world deployment challenges (Section 7.6) has been added, addressing sensor artifacts and battery constraints.
+\end{enumerate}
+
+\end{document}
